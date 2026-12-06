@@ -218,3 +218,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# TerraScan dataset
+data/raw/
+
+# Trained model checkpoints
+artifacts/*.pth
+
+# Generated prediction outputs
+artifacts/terrascan_prediction.png
+artifacts/terrascan_comparison.png
+
+# Dataset exploration outputs
+dataset_visualization.png
+road_patch_visualization.png
+
